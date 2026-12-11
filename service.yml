@@ -11,14 +11,14 @@ labels:
 
 options:
 - version: '34'
-  tag: 34.0.6-apache
-  digest: sha256:143c5910670b7364debbbbe99a82924d96dfe0a5fcc00c2c8639b366ffc4916c
+  tag: 34.0.7-apache
+  digest: sha256:ddd37367d2ffa33a9d7d832e6006081d46a5d0f52e68f72c8c43e4ef071b0ffb
   default: true
   eol: '2027-06-30T00:00:00+00:00'
 - version: '33'
-  tag: 33.0.11-apache
+  tag: 33.0.12-apache
 
-  digest: sha256:c62ca81aa5ba8db04e137f296031312cbfeb166a34311a94a730cedd7ee48906
+  digest: sha256:f4a0fdd931e4200a8c02b24e6840d7d3c90ea74e7072e9c9ee920b76be368484
   eol: '2027-02-28T00:00:00+00:00'
 endpoints:
 - name: nextcloud
