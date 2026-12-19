@@ -12,13 +12,13 @@ labels:
 options:
 - version: '34'
   tag: 34.0.7-apache
-  digest: sha256:1c9c5168f00386ed5f80952630e7d5dccffa5e4f4f1005ffca1fc8f43ef2f911
+  digest: sha256:144c06e0ad6376d75d8b8891889ce3c95e1311c25ea59aa60ee97c25b0b6b201
   default: true
   eol: '2027-06-30T00:00:00+00:00'
 - version: '33'
   tag: 33.0.12-apache
 
-  digest: sha256:f5d396a9a6ecf6b47981db902fe2a1ddcbb0c08cd09d0ff3dc7f33e1c397c994
+  digest: sha256:a4a3d8315bfd49dccf8ff3ff3287e3a539f84cc01f6f38f51f3eedff240f812b
   eol: '2027-02-28T00:00:00+00:00'
 endpoints:
 - name: nextcloud
@@ -256,7 +256,7 @@ helm:
   name: nextcloud
   source: https://nextcloud.github.io/helm/
   chart: nextcloud/nextcloud
-  version: 9.4.6
+  version: 9.4.7
   valueMappings:
     replicas: replicaCount
     nameOverride: nameOverride
